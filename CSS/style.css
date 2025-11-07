@@ -1,0 +1,871 @@
+/* --- Global & General Styles --- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #62358D;
+    /* Warna dasar ungu muda */
+    color: #fff;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+section {
+    padding: 70px 50px;
+    text-align: center;
+}
+
+.btn {
+    background: #1E0138;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background .3s, transform .2s;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #350265;
+    transform: translateY(-2px);
+}
+
+.grid {
+    display: grid;
+    gap: 25px;
+    margin-top: 40px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+    background: #1E0138;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .2);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .3);
+}
+
+.card p {
+    color: #d6c2ff;
+    font-size: .95rem;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #A67BF2;
+}
+
+
+/* --- Header & Navigation --- */
+
+header {
+    background: #1E0138;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .3);
+    height: 75px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #A67BF2;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: color .3s;
+    font-weight: 500;
+}
+
+nav a:hover,
+nav a.active {
+    color: #A67BF2;
+}
+
+
+/* --- Halaman Beranda (index.html) --- */
+
+.hero {
+    background: linear-gradient(135deg, #62358D, #532d79);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 150px 50px;
+}
+
+.hero-text {
+    max-width: 700px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    color: #E8DFFF;
+    margin: 20px 0 30px;
+    font-size: 1.1rem;
+}
+
+
+/* Pengaturan Warna Latar Belakang Section Lainnya */
+
+.features {
+    background: #350265;
+}
+
+.preview {
+    background: #62358D;
+}
+
+.reviews {
+    background: #350265;
+}
+
+.about {
+    background: #62358D;
+}
+
+
+/* Penyesuaian Detail Section */
+
+.preview img {
+    width: 80%;
+    max-width: 950px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, .3);
+}
+
+.reviews .card img,
+.about .card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #62358D;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+
+/* --- Halaman Fitur (fitur.html) --- */
+
+.features-page {
+    background: #350265;
+}
+
+.features-page .tagline {
+    color: #E8DFFF;
+    margin-top: -10px;
+    margin-bottom: 50px;
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.feature-grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    max-width: 1200px;
+    margin: 40px auto 0;
+}
+
+.feature-grid .card .icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #A67BF2;
+    text-shadow: 0 0 10px rgba(166, 123, 242, 0.5);
+}
+
+
+/* --- Halaman Tentang (about.html) --- */
+
+.about-us-page .about-text-box {
+    background: #350265;
+    padding: 40px 50px;
+    border-radius: 15px;
+    margin: 30px auto 70px;
+    max-width: 1000px;
+    color: #E8DFFF;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .2);
+    text-align: center;
+}
+
+.about-us-page .team-grid {
+    max-width: 1000px;
+    margin: 40px auto 0;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.about-us-page .team-member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    object-fit: cover;
+    border: 4px solid #A67BF2;
+}
+
+
+/* --- Halaman Kontak (kontak.html) --- */
+
+.contact-page {
+    background: #350265;
+}
+
+.contact-page .contact-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #1E0138;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .3);
+}
+
+.contact-page .contact-info {
+    line-height: 2;
+    margin-bottom: 30px;
+    color: #E8DFFF;
+    text-align: left;
+}
+
+.contact-page .contact-info strong {
+    color: #A67BF2;
+}
+
+.contact-page .map-container {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, .3);
+}
+
+.contact-page .map-container iframe {
+    border: 0;
+    width: 100%;
+    height: 400px;
+    display: block;
+}
+
+
+/* --- Footer --- */
+
+footer {
+    background: #1E0138;
+    text-align: center;
+    padding: 25px;
+    color: #d6c2ff;
+    font-size: .9rem;
+    margin-top: auto;
+}
+
+
+/* --- Responsive Adjustments --- */
+
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+    section {
+        padding: 50px 20px;
+    }
+    .hero {
+        padding: 100px 20px;
+    }
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+    .hero-text p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .grid,
+    .feature-grid,
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* === GAYA TAMBAHAN UNTUK DESKRIPSI TIM === */
+
+.team-member h3 {
+    margin-bottom: 8px;
+}
+
+.team-member .role {
+    color: #A67BF2;
+    font-weight: 500;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.team-member .description {
+    color: #d6c2ff;
+    font-size: 0.9rem;
+    padding: 0 15px;
+}
+
+
+/* === GAYA TAMBAHAN UNTUK IKON FITUR (index.html) === */
+
+.features .card .icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #A67BF2;
+    text-shadow: 0 0 10px rgba(166, 123, 242, 0.5);
+}
+
+
+/* --- Halaman Login & Registrasi --- */
+
+.auth-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 75px - 74px);
+    padding: 70px 20px;
+    background: #62358D;
+}
+
+.auth-container {
+    max-width: 900px;
+    width: 100%;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    display: flex;
+    overflow: hidden;
+}
+
+.auth-form {
+    flex: 1;
+    padding: 40px;
+    color: #333;
+    min-width: 300px;
+}
+
+.auth-form h2 {
+    color: #1E0138;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.auth-form h3 {
+    color: #555;
+    text-align: center;
+    font-weight: 400;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.auth-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 500;
+    text-align: left;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: #333;
+    background: #f9f9f9;
+}
+
+.auth-form input:focus {
+    outline: none;
+    border-color: #A67BF2;
+    box-shadow: 0 0 5px rgba(166, 123, 242, 0.5);
+}
+
+.btn-auth {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+
+/* * BAGIAN .auth-separator, .social-login, .social-btn, .social-btn.facebook, .social-btn.google
+ * SUDAH SAYA HAPUS DARI SINI KARENA TIDAK DIPAKAI
+ */
+
+.auth-switch {
+    text-align: center;
+    color: #555;
+    margin-top: 25px;
+    font-size: 0.95rem;
+}
+
+.auth-switch a {
+    color: #62358D;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+
+/* --- Panel Grafis Pengganti --- */
+
+.auth-graphic {
+    flex: 1;
+    background-color: #1E0138;
+    overflow: hidden;
+}
+
+.auth-graphic .logo-graphic {
+    display: none;
+}
+
+.auth-graphic p {
+    display: none;
+}
+
+.auth-graphic-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 800px) {
+    .auth-container {
+        flex-direction: column;
+        max-width: 500px;
+    }
+    .auth-graphic {
+        display: none;
+    }
+}
+
+
+/* ========================================================= */
+
+
+/* === HALAMAN USER: Dashboard, Transaksi, Laporan, Budget, Tabungan, Mode Hemat === */
+
+
+/* ========================================================= */
+
+.user-container {
+    padding: 70px 50px;
+    min-height: calc(100vh - 150px);
+    background: #62358D;
+}
+
+.user-container section {
+    margin-bottom: 50px;
+    /* jarak antar section */
+}
+
+
+/* === REVISI 1: Menambah jarak antar card di halaman user === */
+
+.user-container section .card {
+    margin-bottom: 30px;
+}
+
+.user-container section .card:last-child {
+    margin-bottom: 0;
+}
+
+
+/* === AKHIR REVISI 1 === */
+
+
+/* === REVISI BARU: Padding untuk card formulir (Transaksi & Budget) === */
+
+.user-container .card.card-form {
+    padding-top: 45px;
+    padding-bottom: 40px;
+}
+
+
+/* === AKHIR REVISI BARU === */
+
+.user-container h2 {
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.user-container form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.user-container label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #E8DFFF;
+}
+
+.user-container input,
+.user-container select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    color: #333;
+    background: #f9f9f9;
+}
+
+.user-container input:focus,
+.user-container select:focus {
+    outline: none;
+    border-color: #A67BF2;
+    box-shadow: 0 0 6px rgba(166, 123, 242, 0.5);
+}
+
+
+/* === KODE BARU: Grid untuk Statistik Dashboard === */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 kolom sama lebar */
+    gap: 30px;
+    /* Jarak antar card */
+    margin-bottom: 30px;
+    /* Jarak ke card grafik di bawahnya */
+}
+
+
+/* Aturan khusus untuk card di DALAM stats-grid */
+
+.stats-grid .card {
+    margin-bottom: 0;
+    /* Hapus margin bawah karena sudah diatur grid-gap */
+    height: 100%;
+    /* KUNCI UTAMA: Membuat tinggi semua card sama */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* Membuat konten di tengah (vertikal) */
+}
+
+
+/* === AKHIR KODE BARU === */
+
+
+/* --- Tabel Laporan --- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+th,
+td {
+    border-bottom: 1px solid #A67BF2;
+    padding: 12px;
+    text-align: left;
+    color: #E8DFFF;
+}
+
+th {
+    color: #A67BF2;
+    font-weight: 600;
+}
+
+
+/* --- Placeholder untuk grafik --- */
+
+.chart-placeholder {
+    background: #1E0138;
+    border-radius: 12px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #A67BF2;
+    font-weight: 500;
+    box-shadow: inset 0 0 15px rgba(0, 0, 0, .2);
+}
+
+
+/* --- Mode Hemat --- */
+
+
+/* 燥 REVISI TOTAL BAGIAN INI 燥 */
+
+
+/* REVISI BARU: Jarak tombol di card 'Aktifkan' */
+
+.card-activation p {
+    color: #d6c2ff;
+    line-height: 1.7;
+    font-size: .95rem;
+    margin-bottom: 40px;
+    /* Jarak ekstra untuk tombol */
+}
+
+
+/* REVISI BARU: Memperbaiki list angka 'Tips' */
+
+.card-tips ol {
+    width: auto;
+    /* Buat block-nya se-lebar konten */
+    display: inline-block;
+    /* Ini membantu 'width: auto' bekerja dgn baik */
+    margin: 0 auto;
+    /* Pusatkan block-nya */
+    text-align: left;
+    /* Ratakan teks ke kiri (agar rapi dgn nomor) */
+    list-style: decimal;
+    color: #E8DFFF;
+    line-height: 1.8;
+    padding-left: 40px;
+    /* Beri ruang tradisional untuk angka */
+}
+
+
+/* 漕 AKHIR REVISI TOTAL 漕 */
+
+
+/* --- Responsif Halaman User --- */
+
+@media (max-width: 768px) {
+    .user-container {
+        padding: 40px 20px;
+    }
+    table {
+        font-size: 0.9rem;
+    }
+    /* === REVISI 2: Membuat tabel bisa scroll horizontal === */
+    .card table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    /* === AKHIR REVISI 2 === */
+    /* === KODE BARU: Responsif untuk Grid Statistik === */
+    .stats-grid {
+        grid-template-columns: 1fr;
+        /* Buat jadi 1 kolom di HP */
+        gap: 20px;
+    }
+    /* === AKHIR KODE BARU === */
+    /* REVISI BARU: Responsif 'card-tips' */
+    .card-tips ol {
+        width: 100%;
+        /* Biarkan penuhi card di HP */
+        box-sizing: border-box;
+        /* Agar padding tidak merusak lebar */
+    }
+}
+
+
+/* ========================================= */
+
+
+/* === KODE UNTUK IKON MATA & LUPA SANDI === */
+
+
+/* ========================================= */
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+
+/* * Aturan ini akan menimpa 'padding' dari style.css
+ * khusus untuk input password di dalam wrapper.
+*/
+
+.auth-form .password-wrapper input[type="password"],
+.auth-form .password-wrapper input[type="text"] {
+    /* Beri ruang di kanan untuk ikon */
+    padding-right: 45px;
+    box-sizing: border-box;
+    /* Pastikan padding tidak menambah lebar total */
+}
+
+
+/* * REVISI TOTAL IKON MATA
+ * Kita buat "area" tombol di kanan, lalu pusatkan ikon di dalamnya.
+*/
+
+.password-wrapper .toggle-password {
+    position: absolute;
+    top: 0;
+    /* Tempel ke atas */
+    bottom: 0;
+    /* Tempel ke bawah */
+    right: 0;
+    /* Tempel ke kanan */
+    width: 45px;
+    /* Lebar area tombol */
+    /* Kunci Ajaib: Pusatkan ikon di dalam area tombol */
+    display: flex;
+    align-items: center;
+    /* Tengah Vertikal */
+    justify-content: center;
+    /* Tengah Horizontal */
+    cursor: pointer;
+    color: #000;
+    /* Warna hitam */
+    /* Mencegah teks ter-blok saat di-klik */
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.auth-form .forgot-password {
+    display: block;
+    text-align: right;
+    margin-top: -10px;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: #A67BF2;
+}
+
+.auth-form .forgot-password:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================= */
+
+
+/* === AKHIR KODE IKON MATA & LUPA SANDI === */
+
+
+/* ========================================= */
+
+
+/* ========================================= */
+
+
+/* === KODE CSS KHUSUS UNTUK PRINT LAPORAN === */
+
+
+/* ========================================= */
+
+@media print {
+    /* Sembunyikan semua yang tidak perlu */
+    body>header,
+    body>footer,
+    .user-container h2,
+    .card-header button,
+    .user-container section>div:not(.card)/* Sembunyikan notifikasi error jika ada */
+    {
+        display: none !important;
+    }
+    /* Atur ulang layout halaman untuk kertas */
+    body {
+        background: #fff !important;
+        /* Latar belakang jadi putih */
+        color: #000 !important;
+        /* Teks jadi hitam */
+    }
+    main.user-container {
+        padding: 0 !important;
+        background: #fff !important;
+    }
+    .user-container section {
+        padding: 0 !important;
+    }
+    .card {
+        box-shadow: none !important;
+        /* Hilangkan bayangan */
+        border: 1px solid #ccc !important;
+        /* Kasih border tipis */
+        padding: 20px !important;
+        background: #fff !important;
+    }
+    .card-header h3 {
+        color: #000 !important;
+        /* Judul tabel jadi hitam */
+    }
+    /* Pastikan tabelnya terlihat bagus */
+    table,
+    th,
+    td {
+        color: #000 !important;
+        /* Paksa teks jadi hitam */
+        border-color: #999 !important;
+        /* Border abu-abu */
+    }
+    /* Hapus warna merah/hijau di 'Tipe' */
+    span[style*="color"] {
+        color: #000 !important;
+        font-weight: normal !important;
+    }
+}
